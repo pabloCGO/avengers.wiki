@@ -1,3 +1,6 @@
-# Wiki de los avengers!
+### Wiki de los avengers!
 
 Hola, bienvenido a la wiki de lo avengers
+
+### Instalación:
+[Instalación](Instalación)
