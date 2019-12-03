@@ -3,4 +3,4 @@
 Hola, bienvenido a la wiki de lo avengers
 
 ### Instalación:
-[instrucciones](Instalación)
+[instrucciones](instrucciones)
